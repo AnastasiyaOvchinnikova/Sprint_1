@@ -7,11 +7,14 @@ world_champions = {
 }
 
 world_champions['2022'] = 'Аргентина'
-print(world_champions)
+
+for key in world_champions.keys():
+    print(str(key) + ' ' + '-' + ' ' + world_champions[key])
+
 
 country = 'Италия'
-if country in world_champions:
-    print(country + 'cтановилась чемпионом мира по футболу в 21 веке!')
+if country in world_champions.keys() or country in world_champions.values():
+    print(country + ' cтановилась чемпионом мира по футболу в 21 веке!')
 else:
-    print(country + ' ' + 'не выигрывала чемпионат мира по футболу в 21 веке.')
+    print(country + ' не выигрывала чемпионат мира по футболу в 21 веке.')
 
